@@ -1,4 +1,4 @@
-site_name: 开源软件开发课程文档
+site_name: My Docs
 site_description: 基于MkDocs构建的课程实践网站
 theme:
   name: material
